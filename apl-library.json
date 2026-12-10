@@ -3,7 +3,7 @@
  "package": "costream",
  "version": "1.0.0",
  "title": "مكتبة costream للغة APL",
- "description": "مكتبة costream للغة APL. كلمات عربية للغة APL تلف حزمة costream.",
+ "description": "تقييم كشف الأحداث المتفرقة في الإشارات المتصلة بأسماء عربية: تجميع الملفات وبدايات الأحداث.",
  "entry": "costream_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
